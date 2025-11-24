@@ -11,7 +11,7 @@ function Login() {
     const handleSubmit = (e)=>{
         e.preventDefault()
         setUser({name, password})
-    }
+    } 
 
   return (
     <>

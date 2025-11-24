@@ -3,14 +3,13 @@ import './App.css'
 import Login from './Components/Login'
 import Profile from './Components/Profile'
 import UserContextProvider from './context/userContextProvider'
-import userContext from './context/userContext'
 
 function App() {
   return (
-    <userContext.Provider>
+    <UserContextProvider>
       <Login/>
       <Profile/>
-    </userContext.Provider>
+    </UserContextProvider>
   )
 }
 
